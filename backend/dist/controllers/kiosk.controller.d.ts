@@ -1,0 +1,19 @@
+import { Request, Response } from 'express';
+export declare const getKioskSettingsCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const updateKioskSettingsCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const getKioskMenuConfigCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const updateKioskMenuCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const updateProductModifiersCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const listKioskDevicesCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const createKioskPairingCodeCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const updateKioskDeviceCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const revokeKioskDeviceCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const pairKioskDeviceCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const unpairKioskDeviceCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const getKioskDeviceConfigCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const getKioskMenuCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const createKioskOrderCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const getKioskDeviceOrderCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const listKioskOrdersCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+export declare const updateKioskFulfillmentCtrl: (req: Request, res: Response, next: import("express").NextFunction) => void;
+//# sourceMappingURL=kiosk.controller.d.ts.map
